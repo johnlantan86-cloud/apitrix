@@ -1,0 +1,26 @@
+{
+  "name": "apitrix",
+  "version": "1.0.0",
+  "description": "School management backend API built with Node.js and Express",
+  "keywords": [
+    "nodejs",
+    "express",
+    "school-management",
+    "api"
+  ],
+  "homepage": "https://github.com/johnlantan86-cloud/apitrix#readme",
+  "bugs": {
+    "url": "https://github.com/johnlantan86-cloud/apitrix/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/johnlantan86-cloud/apitrix.git"
+  },
+  "license": "ISC",
+  "author": "John",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
